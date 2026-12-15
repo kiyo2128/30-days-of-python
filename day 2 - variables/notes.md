@@ -5,6 +5,7 @@ examples include print(), len(), type(), int(), float(), str(), input(), list(),
 to get the list of python keywords - help('keywords')
 
 variables store data in computer memory, a variable is a memory address where data is stored.
+a variable is a memory address where data is stored.
 
 you can declare multiple variables in a line
 

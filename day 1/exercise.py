@@ -37,19 +37,19 @@ gender = "boy"
 
 student = True
 
-# list
+# list - square brackets, ordered, can be modified
 subjects = ['maths', 'eng', 'phy', 'chem', 'bio']
 print(subjects)
 
-# tuple
+# tuple - circle brackets, ordered, cannot be modified after being created
 octane = ('e85', 'body', 'rendezvouz', 'secondhand')
 print(octane)
 
-# set
+# set - unordered, curly bracket, unique items
 fruits = {'apple', 'mango', 'banana'}
 print(fruits)
 
-# dictionary
+# dictionary - key value pairs
 
 personal = {
   "name": "sammy",
@@ -69,6 +69,8 @@ y = 8 - 3
 e_distance = (x**2 + y**2) ** 0.5
 
 print(e_distance)
+
+
 
 
 
