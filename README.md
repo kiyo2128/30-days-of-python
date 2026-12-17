@@ -9,13 +9,13 @@ this repository contains my daily exercises, notes, experiments and projects as 
 
 - [X] day 01 - introduction
 - [X] day 02 - variables and built-in functions
-- [ ] day 03 - operators
-- [ ] day 04 - strings
-- [ ] day 05 - lists
-- [ ] day 06 - tuples
-- [ ] day 07 - sets
-- [ ] day 08 - dictionaries
-- [ ] day 09 - conditionals
+- [X] day 03 - operators
+- [X] day 04 - strings
+- [X] day 05 - lists
+- [X] day 06 - tuples
+- [X] day 07 - sets
+- [X] day 08 - dictionaries
+- [X] day 09 - conditionals
 - [ ] day 10 - loops
 - [ ] day 11 - functions
 - [ ] day 12 - modules
