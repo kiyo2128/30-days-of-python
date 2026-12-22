@@ -359,7 +359,7 @@ print(grade(scores))
 
 
 
-
+# combined logic
 
 def number_analyzer(numbers):
     total = sum(numbers)
@@ -425,19 +425,157 @@ print(word_frequency(sentence))
 
 
 
-print('you can deposit, withdraw, check balance and exit')
-want_to_do = input('what do you want to do: ')
-bank_account = 0
+
+
+
+
 
 # def banking_system():
-while want_to_do != 'exit':
-      want_to_do = input('what do you want to do: ')
+#    balance = 0
+#    print('you can deposit, withdraw, check balance and exit')
 
-      if want_to_do == 'deposit':
-         amount = int(input('how much do you want to deposit: '))  
-         bank_account += amount  
+#    to_do = input('what do you want to do: ')
 
-print(bank_account)
+#    while to_do != 'exit':
+
+#       if to_do == 'deposit':
+#         depo = int(input('how much do you want to deposit: '))
+#         balance += depo
+
+#       elif to_do == 'withdraw':
+#          withd = int(input('how mudh do you want to withdraw: '))
+
+#          if balance < withd:
+#             print('insufficient balance')
+#          else:
+#             balance -= withd
+
+#       elif to_do == 'check balance':
+#          print(f'your balance is {balance}')
+
+#       else:
+#          print('invalid transaction')
+
+#       to_do = input('what do you want to do: ')
+
+#    return balance
+
+# print(banking_system())
+
+
+
+
+# def quiz_app():
+   
+#    correct = 0
+#    incorrect = 0
+
+#    quiz = {
+#     "what is the capital of japan?": "tokyo",
+#     "how many days are in a leap year?": "366",
+#     "what is the largest planet in our solar system?": "jupiter",
+#     "which language is primarily used for styling web pages?": "css",
+#     "what is 12 multiplied by 8?": "96",
+#     "what is the chemical symbol for gold?": "au",
+#     "which ocean is the largest?": "pacific",
+#     "how many sides does a hexagon have?": "6",
+#     "what is the smallest prime number?": "2",
+#     "which animal is known as the king of the jungle?": "lion"
+# }
+
+
+#    for i, j in quiz.items():
+#       print(i)
+#       answer = input('enter your answer: ').lower()
+
+#       if answer == j:
+#          correct += 1
+
+#       else:
+#          incorrect += 1
+
+#    percentage = (correct / 10) * 100
+
+#    return (f'you got {correct} questions right, and {incorrect} questions wrong. your percentage is {percentage}% ')
+
+# print(quiz_app())
+
+
+# problem solving challenges
+
+
+def second_largest(numbers):
+   
+   new_numbers = sorted(numbers, reverse = True)
+
+   print (new_numbers[1])
+
+second_largest([12, 45, 7, 89, 34, 89, 23, 56, 2, 71, 45, 98, 34, 67, 12])
+
+
+
+
+def palindrome(word):
+   reverse = word[::-1]
+
+   for i in word:
+      for j in reverse:
+         if i == j:
+            return 'palindrome'
+         else:
+            return 'not palindrome'
+
+print(palindrome('detartrated'))
+
+
+
+def prime_number_check(n):
+   if n <= 1:
+      return False
+
+   for i in range(2, int(n**0.5) + 1):
+      if n % i == 0:
+         return False
+
+   return True
+
+print(prime_number_check(11))
+
+
+
+
+def list_comparison(list1, list2):
+   new_list = set()
+   for i in list1:
+      for k in list2:
+         if i == k:
+            new_list.add(i)
+
+   return new_list
+
+print(list_comparison(list1 = [12, 45, 7, 89, 34, 23, 56, 2, 71, 45, 12]
+, list2 = [45, 89, 100, 34, 56, 8, 71, 12, 90, 45]))
+
+
+word = 'aaabbcccc'
+for i in word:
+   print(i + str(word.count(i)))
+
+
+
+   
+   
+
+
+
+
+   
+
+          
+
+      
+      
+      
       
       
       
