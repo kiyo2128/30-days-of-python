@@ -107,3 +107,18 @@ print(table)
 lst = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
 flat_list = [i for i in lst for i in i if i % 2 == 0]
 print(flat_list)
+
+
+numbers = [-4, -3, -2, -1, 0, 2, 4, 6]
+negative = [i for i in numbers if i <= 0]
+print(negative)
+
+
+list_of_lists =[[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+
+flat_list = [i for i in list_of_lists for i in i]
+print(flat_list)
+
+
+countries = [[('Finland', 'Helsinki')], [('Sweden', 'Stockholm')], [('Norway', 'Oslo')]]
+

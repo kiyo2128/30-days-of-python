@@ -518,7 +518,7 @@ second_largest([12, 45, 7, 89, 34, 89, 23, 56, 2, 71, 45, 98, 34, 67, 12])
 def palindrome(word):
    reverse = word[::-1]
 
-   for i in word:
+   for i in word: 
       for j in reverse:
          if i == j:
             return 'palindrome'
@@ -557,10 +557,17 @@ print(list_comparison(list1 = [12, 45, 7, 89, 34, 23, 56, 2, 71, 45, 12]
 , list2 = [45, 89, 100, 34, 56, 8, 71, 12, 90, 45]))
 
 
-word = 'aaabbcccc'
-for i in word:
-   print(i + str(word.count(i)))
+from itertools import groupby
 
+
+def char_compress(word):
+   result = ''
+   for letter, count in groupby(word):
+    result += letter + str(len(list(count)))
+
+   return result
+
+print(char_compress('aaabbcccc'))
 
 
    

@@ -49,3 +49,35 @@ list_of_lists = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
 flattened_list = [ number for row in list_of_lists for number in row]
 print(flattened_list)    # [1, 2, 3, 4, 5, 6, 7, 8, 9]
 
+
+
+# lambda functions
+
+lambda function is a small anonymous function without a name. it can take any number of arguments, but can only have one expression
+
+# syntax
+x = lambda param1, param2, param3: param1 + param2 + param3
+print(x(arg1, arg2, arg3))
+
+# let us look at how to write a normal named function as a lambda function
+
+def add_two_nums(a, b):
+    sum = a + b:
+    return sum
+
+print(add_two_nums(2, 3))
+
+
+# in lambda form
+
+add_two_nums = lambda a, b: a + b
+print(add_two_nums(2, 3))
+
+# lambda function inside another function
+
+def power(n):
+    return lambda n: x ** n
+
+cube = power(2)(3)
+print(cube)
+
