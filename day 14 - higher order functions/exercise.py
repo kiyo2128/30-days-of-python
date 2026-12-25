@@ -1,5 +1,10 @@
 # function as a parameter
 
+from functools import reduce
+
+
+
+
 def sum_number(num):
 
   return sum(num)
@@ -167,3 +172,15 @@ names = ['Asabeneh', 'Lidiya', 'Ermias', 'Abraham']
 
 long_namee = filter(lambda name: len(name) > 7, names)
 print(list(long_namee))
+
+
+# python reduce functions
+
+from functools import reduce
+
+numbers_str = ['1', '2', '3', '4', '5']
+def add_two_nums(x, y):
+  return int(x) + int(y)
+
+total = reduce(add_two_nums, numbers_str)
+print(total)
